@@ -1,5 +1,3 @@
-##Documentation
-
 ###Twitter 
 
 REST APIs:
