@@ -12,6 +12,9 @@ OAuth:
 
 >https://dev.twitter.com/oauth
 
+Collections API:
+>https://dev.twitter.com/rest/collections/about
+
 ---
 
 ###Bootstrap:
