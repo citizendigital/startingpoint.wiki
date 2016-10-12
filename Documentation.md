@@ -19,7 +19,9 @@ OAuth:
 >https://hueniverse.com/oauth
 
 Collections API:
->https://dev.twitter.com/rest/collections/about
+>https://dev.twitter.com/rest/collections/about  
+>https://dev.twitter.com/rest/reference/get/collections/list  
+>https://dev.twitter.com/rest/reference/get/collections/entries  
 
 Web Intents:
 >https://dev.twitter.com/web/tweet-button/web-intent
