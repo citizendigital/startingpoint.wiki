@@ -11,7 +11,8 @@ Streaming APIs:
 OAuth:
 
 >https://dev.twitter.com/oauth  
->https://dev.twitter.com/oauth/overview
+>https://dev.twitter.com/oauth/overview  
+>https://hueniverse.com/oauth
 
 Collections API:
 >https://dev.twitter.com/rest/collections/about
