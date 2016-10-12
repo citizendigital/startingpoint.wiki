@@ -16,6 +16,9 @@ OAuth:
 Collections API:
 >https://dev.twitter.com/rest/collections/about
 
+Web Intents:
+>https://dev.twitter.com/web/tweet-button/web-intent
+
 ---
 
 ###Bootstrap:
