@@ -1,9 +1,5 @@
 ###Twitter 
 
-Libraries:
-
->https://dev.twitter.com/overview/api/twitter-libraries
-
 REST APIs:
 
 >https://dev.twitter.com/rest/public
@@ -18,13 +14,18 @@ OAuth:
 >https://dev.twitter.com/oauth/overview  
 >https://hueniverse.com/oauth
 
+Web Intents:
+>https://dev.twitter.com/web/tweet-button/web-intent
+
 Collections API:
 >https://dev.twitter.com/rest/collections/about  
 >https://dev.twitter.com/rest/reference/get/collections/list  
 >https://dev.twitter.com/rest/reference/get/collections/entries  
 
-Web Intents:
->https://dev.twitter.com/web/tweet-button/web-intent
+Search API:
+>https://dev.twitter.com/rest/public/search  
+>https://dev.twitter.com/rest/public/search-by-place  
+>https://dev.twitter.com/rest/public/timelines  
 
 ---
 
