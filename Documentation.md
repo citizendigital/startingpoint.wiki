@@ -24,6 +24,7 @@ Collections API:
 
 Search API:
 >https://dev.twitter.com/rest/public/search  
+>https://dev.twitter.com/rest/reference/get/search/tweets  
 >https://dev.twitter.com/rest/public/search-by-place  
 >https://dev.twitter.com/rest/public/timelines  
 
